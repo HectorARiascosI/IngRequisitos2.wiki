@@ -1,5 +1,5 @@
 # Yo'Jobs
-blob:https://web.whatsapp.com/6a75fd87-0f98-4d9b-930d-822b4572aeec
+![image](https://github.com/user-attachments/assets/7a06afa9-d5fc-4298-a2fa-b0cdd91f9378)
 
 # Integrantes:
 * Jennifer Tatiana Torres Gomez; Correo: jennifer.torresgo@campusucc.edu.co
