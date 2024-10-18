@@ -1,4 +1,4 @@
-# YoJobs
+# Yo'Jobs
 ![image](https://github.com/user-attachments/assets/455e6489-7cba-4d4c-b9fa-f83f81545195)
 
 # Integrantes:
